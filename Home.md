@@ -16,6 +16,8 @@ Here are a list of things to have before starting this tutorial:
 4. After half minute wait, the virtual environment should be activated.  Now use pip3 install on the command prompt to install the “slackclient” library for your Python via the following command: *`pip3 install slackclient`*
 
 
+***
+
 
 
 
