@@ -24,7 +24,7 @@ Here are a list of things to have before starting this tutorial:
 1. Assume you already signed in to Slack and suppose you have created a workspace called “TestSpace” (see https://get.slack.help/hc/en-us/articles/206845317-Create-a-Slack-workspace on how to create Slack workspace) at https://testspace2.slack.com (example).    
 
 2. Visit https://api.slack.com/apps/new to create a new Slack app for your chatbot.  At the popup window, use “Country Population Bot” as App Name and select “TestSpace” from the drop-down menu, and click “Create App” green button to create app. 
-
+![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/1z.PNG)
 
 
 
