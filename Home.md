@@ -1,4 +1,4 @@
-# Country Population Slack Chatbot using Python - Windows
+# Country Population Slackbot via Python on Windows
 
 ### Prerequisite 
 Here are a list of things to have before starting this tutorial:
