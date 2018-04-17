@@ -31,5 +31,9 @@ Here are a list of things to have before starting this tutorial:
 
 
 ***
+### STEP 3 – Configure Slack APIs and App
+1. Click on “Bot Users” tab on left side panel, and click “Add a Bot User” button.
+
+2. At the resulting page, type in “Display name” and “Default username”, and click “Add Bot User” button:
 
 
