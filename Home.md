@@ -37,3 +37,11 @@ Here are a list of things to have before starting this tutorial:
 2. At the resulting page, type in “Display name” and “Default username”, and click “Add Bot User” button:
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/1zz.PNG)
 
+3. After this is done, click “Save Changes”
+![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/1zzz.PNG)
+
+4. Click on “Install App” tab on left side, and click “Install App to Workspace” green button:
+![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/2q.PNG)
+ 
+5. Click “Authorize” button in the authorization page, and you enter this page with Slack tokens for the app:
+
