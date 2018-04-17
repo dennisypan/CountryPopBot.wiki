@@ -1,11 +1,10 @@
 # Country Population Slackbot - Python Tutorial
 
 ### Prerequisite 
-This tutorial applies to only Windows PC, preferably Windows 10.
-Here are a list of things to have before starting this tutorial:
+This tutorial applies to only Windows PC, preferably Windows 10.  Below are a list of things to have before you can start this tutorial:
 * Have Python 3 installed
 * Have pip and virtualenv to address Python application dependencies
-* Have a free Slack account and create a workspace
+* Have a free Slack account and created a workspace
 
 
 ***
