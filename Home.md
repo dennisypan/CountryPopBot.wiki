@@ -62,3 +62,10 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 4. If the chatbot run successfully, you should see the following message:
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/4.PNG)
  
+
+***
+### STEP 5 – Test the Slack Chatbot!
+5. Go to your “TestSpace” workspace on Slack at https://testspace2.slack.com (example).
+
+6. At any chat space, type @Country Population followed by “help” (and hit “Enter” key) to see a list of commands you can use for your “Country Population” Slack chatbot!
+![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/5.PNG)
