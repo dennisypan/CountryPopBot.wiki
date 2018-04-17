@@ -1,6 +1,7 @@
-# Country Population Slackbot via Python on Windows
+# Country Population Slackbot - Python Tutorial
 
 ### Prerequisite 
+This tutorial applies to only Windows PC, preferably Windows 10.
 Here are a list of things to have before starting this tutorial:
 * Have Python 3 installed
 * Have pip and virtualenv to address Python application dependencies
