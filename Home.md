@@ -44,4 +44,4 @@ Here are a list of things to have before starting this tutorial:
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/2q.PNG)
  
 5. Click “Authorize” button in the authorization page, and you enter this page with Slack tokens for the app:
-
+![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/3.PNG)
