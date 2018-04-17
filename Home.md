@@ -35,5 +35,5 @@ Here are a list of things to have before starting this tutorial:
 1. Click on “Bot Users” tab on left side panel, and click “Add a Bot User” button.
 
 2. At the resulting page, type in “Display name” and “Default username”, and click “Add Bot User” button:
-
+![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/1zz.PNG)
 
