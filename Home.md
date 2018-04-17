@@ -65,10 +65,10 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 
 ***
 ### STEP 5 – Test the Slack Chatbot!
-5. Go to your “TestSpace” workspace on Slack at https://testspace2.slack.com (example).
+1. Go to your “TestSpace” workspace on Slack at https://testspace2.slack.com (example).
 
-6. At any chat space, type @Country Population followed by “help” (and hit “Enter” key) to see a list of commands you can use for your “Country Population” Slack chatbot!
+2. At any chat space, type @Country Population followed by “help” (and hit “Enter” key) to see a list of commands you can use for your “Country Population” Slack chatbot!
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/5.PNG)
 
-7. Type @Country Population followed by “A” (and hit “Enter” key) to see a list of countries started with “A” in their acronyms: 
+3. Type @Country Population followed by “B” (and hit “Enter” key) to see a list of countries started with “B” in their acronyms: 
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/111.PNG)
