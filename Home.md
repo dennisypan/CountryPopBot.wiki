@@ -45,3 +45,5 @@ Here are a list of things to have before starting this tutorial:
  
 5. Click “Authorize” button in the authorization page, and you enter this page with Slack tokens for the app:
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/3.PNG)
+
+6. Copy “OAuth Access Token” and “Bot User OAuth Access Token” you see to your notepad.
