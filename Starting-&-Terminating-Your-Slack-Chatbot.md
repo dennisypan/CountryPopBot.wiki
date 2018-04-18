@@ -18,12 +18,12 @@ If you closed the command prompt, the virtual environment for your chatbot will 
 
 5. NOTE: For (4), if you use a Mac machine, use "export" instead of "set".  So in this case you use: **`export SLACK_BOT_TOKEN=________________________`**
 
-5. Issue the follow command to run the chatbot: 
+6. Issue the follow command to run the chatbot: 
 **`python CountryPopBot.py`**
 
 
-6. On your browser, go to your “TestSpace” workspace on Slack at https://testspace2.slack.com (example), and play with your **@Country Population** chatbot!  Always use "help" to see which commands you can use on this chatbot.  
+7. On your browser, go to your “TestSpace” workspace on Slack at https://testspace2.slack.com (example), and play with your **@Country Population** chatbot!  Always use "help" to see which commands you can use on this chatbot.  
 
-7. To terminate the chatbot you created, do “Ctrl - c” on command prompt. 
+8. To terminate the chatbot you created, do “Ctrl - c” on command prompt. 
 
-8. If you did not close the command prompt and want to restart the chatbot immediately, issue the command **`python CountryPopBot.py`**  
+9. If you did not close the command prompt and want to restart the chatbot immediately, issue the command **`python CountryPopBot.py`**  
