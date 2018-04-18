@@ -16,7 +16,7 @@ If you closed the command prompt, the virtual environment for your chatbot will 
 4. Issue the following command on command prompt to set the SLACK_BOT_TOKEN (just replace the underline area after the = sign with “Bot User OAuth Access Token” you copied to your notepad):
 **`set SLACK_BOT_TOKEN=________________________`**
 
-4e. NOTE: For (1), if you use a Mac machine, use "export" instead of "set".  So in this case you use: ***`export SLACK_BOT_TOKEN=________________________`***
+5. NOTE: For (4), if you use a Mac machine, use "export" instead of "set".  So in this case you use: **`export SLACK_BOT_TOKEN=________________________`**
 
 5. Issue the follow command to run the chatbot: 
 **`python CountryPopBot.py`**
