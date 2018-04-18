@@ -19,7 +19,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 ***
 
 ### STEP 1 – Create Virtual Environment for Chatbot
-1. Create a folder “CountryPopBot” in C drive, open a command prompt and use this command: *`cd C:\CountryPopBot`*
+1. Create a folder “CountryPopBot” in C drive, open a command prompt and use this command: ***`cd C:\CountryPopBot`***
 
 2. After you are at “C:\CountryPopBot”, use the following command to create a virtual environment: *`virtualenv CountryPopBot`*
 
