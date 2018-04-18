@@ -1,7 +1,7 @@
 ### Starting your Chatbot
 If you closed the command prompt, the virtual environment for your chatbot will close too.  To start your chatbot via command prompt again, do the following on the command prompt:
 
-1. Enter the “CountryPopBot” folder on the C drive of your PC via the following command:
+1. Enter the “CountryPopBot” folder on the C drive of your Windows PC via the following command:
 **`cd C:\CountryPopBot`**
 
 
@@ -14,11 +14,11 @@ If you closed the command prompt, the virtual environment for your chatbot will 
 
 
 4. Issue the following command to set the SLACK_BOT_TOKEN (just replace the underline area after the = sign with “Bot User OAuth Access Token” you copied to your notepad):
-> `set SLACK_BOT_TOKEN=________________________`
+**`set SLACK_BOT_TOKEN=________________________`**
 
 
 5. Issue the follow command to run the chatbot: 
-> `python CountryPopBot.py`
+**`python CountryPopBot.py`**
 
 
 6. On your browser, go to your “TestSpace” workspace on Slack at https://testspace2.slack.com (example), and play with your @Country Population chatbot!  
