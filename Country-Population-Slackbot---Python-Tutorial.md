@@ -25,7 +25,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 
 3. Activate the virtual environment via running “activate.bat” in your Python.  Note the path to “activate.bat” depends on where you installed Python on your Windows machine.  The command below is an example only, but in most cases the path to “activate.bat” on your machine follows similar pattern. ***`C:\Users\xxx\AppData\Local\Programs\Python\Python36\Lib\venv\scripts\nt\activate.bat`***
 
-4. After half minute wait, the virtual environment should be activated.  Now use pip3 install on the command prompt to install the “slackclient” library for your Python via the following command: *`pip3 install slackclient`*
+4. After half minute wait, the virtual environment should be activated.  Now use pip3 install on the command prompt to install the “slackclient” library for your Python via the following command: ***`pip3 install slackclient`***
 
 
 ***
