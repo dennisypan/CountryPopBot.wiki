@@ -61,7 +61,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 ***
 ### STEP 4 – Set Slack Chatbot Token, Coding Chatbot, Run Chatbot
 1. Return to command prompt, and issue the following command to set SLACK_BOT_TOKEN (just replace the underline area after the = sign with “Bot User OAuth Access Token” you just copied to your notepad):
-***`set SLACK_BOT_TOKEN=________________________`***
+***`set SLACK_BOT_TOKEN=________________________`*** (use "export" instead of "set" if you are on Mac)
 
 2. Download **CountryPopBot.py** and **CtrPopData2016.csv** on this GitHub (find them at https://github.com/dennisypan/CountryPopBot) to “C:\CountryPopBot” folder.  The Python file contains code for the chatbot, and the CSV file contains data on country population.
 
