@@ -1,11 +1,13 @@
 # Country Population Slackbot - Python Tutorial
 
 ### Introduction
-The goal is to create and run a Slack chatbot that allows you to:
+The goal is to create and run a "Country Population" Slack chatbot that allows you to:
 * View population of a given country
 * Find country with the largest population on this planet
 * Find country with smallest population on this planet
+* Find global average country population 
 * View a list of countries starting with a particular letter (e.g. "B")
+* See a list of commands one can use for this chatbot 
 
 
 ***
