@@ -1,5 +1,3 @@
-# Country Population Slackbot - Python Tutorial
-
 ### Introduction
 The goal is to create and run a "Country Population" Slack chatbot that allows you to:
 * View population of a given country
