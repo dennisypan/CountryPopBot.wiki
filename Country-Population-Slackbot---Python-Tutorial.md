@@ -68,7 +68,7 @@ This tutorial applies to only Windows PC, preferably Windows 10.  Below are a li
 3. At command prompt, issue the follow command to run the chatbot: 
 ***`python CountryPopBot.py`***
 
-4. If the chatbot run successfully, you should see the following message:
+4. If the chatbot run successfully, you should see this message on command prompt:
 ![](https://github.com/dennisypan/CountryPopBot_images2/blob/master/4.PNG)
  
 
