@@ -1,7 +1,7 @@
 ### Starting your Chatbot
 If you closed the command prompt, the virtual environment for your chatbot will close too.  To start your chatbot via command prompt again, do the following on the command prompt:
 
-1. Enter the “CountryPopBot” folder on your C drive via the following command:
+1. Enter the “CountryPopBot” folder on your PC's C drive via the following command:
 **`cd C:\CountryPopBot`**
 
 
