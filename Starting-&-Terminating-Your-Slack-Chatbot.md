@@ -2,16 +2,15 @@
 If you closed the command prompt, the virtual environment for your chatbot will close too.  To start your chatbot via command prompt again, do the following on the command prompt:
 
 1. Enter the “CountryPopBot” folder on your C drive via the following command:
-> **`cd C:\CountryPopBot`**
-.
+**`cd C:\CountryPopBot`**
 
 
 2. After you are at “C:\CountryPopBot”, use the following command to create a virtual environment: 
-> `virtualenv CountryPopBot`
+**`virtualenv CountryPopBot`**
 
 
 3. Activate the virtual environment via running “activate.bat” in your Python.  Note the path to “activate.bat” depends on where you installed Python on your Windows machine.  The command below is an example only, but in most cases the path to “activate.bat” on your machine follows similar pattern.
-> `C:\Users\i850576\AppData\Local\Programs\Python\Python36\Lib\venv\scripts\nt\activate.bat`
+**`C:\Users\xxx\AppData\Local\Programs\Python\Python36\Lib\venv\scripts\nt\activate.bat`**
 
 
 4. Issue the following command to set the SLACK_BOT_TOKEN (just replace the underline area after the = sign with “Bot User OAuth Access Token” you copied to your notepad):
