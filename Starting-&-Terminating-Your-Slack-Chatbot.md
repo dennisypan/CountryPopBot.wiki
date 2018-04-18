@@ -13,7 +13,7 @@ If you closed the command prompt, the virtual environment for your chatbot will 
 **`C:\Users\xxx\AppData\Local\Programs\Python\Python36\Lib\venv\scripts\nt\activate.bat`**
 
 
-4. Issue the following command to set the SLACK_BOT_TOKEN (just replace the underline area after the = sign with “Bot User OAuth Access Token” you copied to your notepad):
+4. Issue the following command on command prompt to set the SLACK_BOT_TOKEN (just replace the underline area after the = sign with “Bot User OAuth Access Token” you copied to your notepad):
 **`set SLACK_BOT_TOKEN=________________________`**
 
 
